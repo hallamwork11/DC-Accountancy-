@@ -1,0 +1,186 @@
+/* ============================================================
+   DC ACCOUNTANCY SERVICES — TYPOGRAPHY
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   HEADINGS
+   ------------------------------------------------------------ */
+h1, h2, h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: var(--leading-tight);
+  color: inherit;
+}
+
+h4, h5, h6 {
+  font-family: var(--font-body);
+  font-weight: 600;
+  line-height: var(--leading-normal);
+  color: inherit;
+}
+
+h1 { font-size: var(--text-h1); }
+h2 { font-size: var(--text-h2); }
+h3 { font-size: var(--text-h3); }
+h4 { font-size: var(--text-h4); }
+
+/* Display heading — used for hero H1 */
+.heading-display {
+  font-family: var(--font-display);
+  font-size: var(--text-h1);
+  font-weight: 600;
+  line-height: var(--leading-tight);
+  letter-spacing: -0.01em;
+}
+
+/* Section heading — H2 with constrained max width */
+.heading-section {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  font-weight: 600;
+  line-height: var(--leading-snug);
+  max-width: 26ch;
+}
+
+.heading-section--centred {
+  text-align: center;
+  margin-inline: auto;
+}
+
+/* Card heading — H3 */
+.heading-card {
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  font-weight: 600;
+  line-height: var(--leading-snug);
+}
+
+/* Sub-heading — H4 in Inter SemiBold */
+.heading-sub {
+  font-family: var(--font-body);
+  font-size: var(--text-h4);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+/* ------------------------------------------------------------
+   BODY TEXT
+   ------------------------------------------------------------ */
+p {
+  color: inherit;
+}
+
+.text-lead {
+  font-size: var(--text-lg);
+  line-height: var(--leading-relaxed);
+  color: var(--color-graphite);
+}
+
+.text-lead--light {
+  color: var(--color-off-white);
+  opacity: 0.88;
+}
+
+.text-body {
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+}
+
+.text-small {
+  font-size: var(--text-xs);
+  line-height: var(--leading-normal);
+  color: var(--color-mid-grey);
+}
+
+/* ------------------------------------------------------------
+   PROSE — used in body copy blocks
+   ------------------------------------------------------------ */
+.prose {
+  max-width: 65ch;
+}
+
+.prose p + p {
+  margin-top: 1.25em;
+}
+
+.prose p:first-child {
+  position: relative;
+  padding-left: 1.25rem;
+}
+
+.prose p:first-child::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.15em;
+  bottom: 0.15em;
+  width: 3px;
+  background-color: var(--color-gold);
+}
+
+/* ------------------------------------------------------------
+   TESTIMONIAL QUOTE
+   ------------------------------------------------------------ */
+.quote-text {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.1875rem;
+  line-height: 1.65;
+  color: var(--color-graphite);
+}
+
+.quote-text--light {
+  color: var(--color-off-white);
+}
+
+/* ------------------------------------------------------------
+   LABELS & META
+   ------------------------------------------------------------ */
+.label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-mid-grey);
+}
+
+.label--gold {
+  color: var(--color-gold);
+}
+
+/* ------------------------------------------------------------
+   LINK UNDERLINE — standard inline links
+   ------------------------------------------------------------ */
+.link-underline {
+  text-decoration: underline;
+  text-decoration-color: var(--color-gold);
+  text-underline-offset: 3px;
+  transition: text-decoration-color var(--duration-base);
+}
+
+.link-underline:hover {
+  text-decoration-color: var(--color-gold-deep);
+}
+
+/* ------------------------------------------------------------
+   RESPONSIVE TYPOGRAPHY
+   ------------------------------------------------------------ */
+@media (max-width: 768px) {
+  .heading-display {
+    font-size: 2.5rem;
+  }
+
+  .heading-section {
+    font-size: 2rem;
+  }
+
+  .heading-card {
+    font-size: 1.625rem;
+  }
+
+  .prose {
+    max-width: 100%;
+  }
+}

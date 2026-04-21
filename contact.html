@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — DC Accountancy Services</title>
+  <meta name="description" content="Start a conversation with DC Accountancy Services. Request a 30-minute discovery call with Daniel Meguille — no obligation, no jargon.">
+
+  <meta property="og:title" content="Contact DC Accountancy Services">
+  <meta property="og:description" content="A 30-minute discovery conversation costs nothing and clarifies everything. Request yours today.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/images/og/og-contact.jpg">
+
+  <link rel="canonical" href="https://dcaccountancy.co.uk/contact">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="site-nav scrolled" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="site-nav__inner">
+        <a href="index.html" class="site-nav__logo" aria-label="DC Accountancy Services home">
+          DC <span>Accountancy</span>
+        </a>
+        <div class="site-nav__links" role="list">
+          <a href="services.html" class="site-nav__link" role="listitem">Services</a>
+          <a href="about.html" class="site-nav__link" role="listitem">About</a>
+          <a href="contact.html" class="site-nav__link" role="listitem" aria-current="page">Contact</a>
+        </div>
+        <a href="tel:+442071234567" class="site-nav__phone" aria-label="Call us">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-25.12a7.93,7.93,0,0,0,.56-.75,16,16,0,0,0,1.4-15.27l-.06-.13L97.54,33.63a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.89-48.92A16,16,0,0,0,222.37,158.46Z"/></svg>
+          +44 (0)20 7123 4567
+        </a>
+        <a href="contact.html" class="btn btn--primary site-nav__cta" aria-current="page">Discovery Call</a>
+        <button class="site-nav__hamburger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div id="mobile-menu" class="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="services.html" class="mobile-menu__link">Services</a>
+    <a href="about.html" class="mobile-menu__link">About</a>
+    <a href="contact.html" class="mobile-menu__link">Contact</a>
+    <p class="mobile-menu__phone"><a href="tel:+442071234567">+44 (0)20 7123 4567</a> — Mon–Fri, 9am–6pm</p>
+    <a href="contact.html" class="btn btn--primary mobile-menu__cta">Request a Discovery Call</a>
+  </div>
+
+  <main id="main-content">
+
+    <!-- CONTACT HERO -->
+    <header class="contact-hero" aria-label="Contact us">
+      <div class="container">
+        <span class="gold-rule" aria-hidden="true"></span>
+        <h1 class="contact-hero__title">Start the conversation.</h1>
+        <p class="contact-hero__body">
+          Tell us about your business. There is no obligation — only clarity about whether we are the right fit for each other.
+        </p>
+      </div>
+    </header>
+
+    <!-- CONTACT BODY -->
+    <section class="section section--off-white" aria-label="Contact form and details">
+      <div class="container">
+        <div class="contact-layout">
+
+          <!-- LEFT: FORM -->
+          <div>
+
+            <!--
+              PRODUCTION: Configure Netlify Forms by adding data-netlify="true" to the <form> tag.
+              The form will automatically be detected by Netlify on deployment.
+              Change action to "/thank-you" and handle that page, or use the inline success message below.
+            -->
+            <form
+              id="contact-form"
+              name="discovery-enquiry"
+              method="POST"
+              action="/"
+              data-netlify="true"
+              netlify-honeypot="bot-field"
+              novalidate
+              aria-label="Discovery call enquiry form"
+            >
+              <!-- Netlify honeypot (hidden from users) -->
+              <input type="hidden" name="form-name" value="discovery-enquiry">
+              <div style="display:none" aria-hidden="true">
+                <label>Do not fill this out: <input name="bot-field"></label>
+              </div>
+
+              <h2 class="contact-form__title">Request a Discovery Call</h2>
+              <p class="contact-form__subtext">
+                We respond to all enquiries within one business day. Fields marked optional are exactly that.
+              </p>
+
+              <div class="form-field">
+                <label class="form-label" for="name">Your Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  class="form-input"
+                  autocomplete="name"
+                  required
+                  aria-required="true"
+                >
+                <span class="form-error" role="alert">Please enter your name.</span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="business_name">Business Name</label>
+                <input
+                  type="text"
+                  id="business_name"
+                  name="business_name"
+                  class="form-input"
+                  autocomplete="organization"
+                  required
+                  aria-required="true"
+                >
+                <span class="form-error" role="alert">Please enter your business name.</span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="role">Your Role</label>
+                <select id="role" name="role" class="form-select" required aria-required="true">
+                  <option value="" disabled selected>Select your role</option>
+                  <option value="founder-owner">Founder / Owner</option>
+                  <option value="managing-director">Managing Director</option>
+                  <option value="finance-director">Finance Director</option>
+                  <option value="other">Other</option>
+                </select>
+                <span class="form-error" role="alert">Please select your role.</span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="email">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-input"
+                  autocomplete="email"
+                  required
+                  aria-required="true"
+                >
+                <span class="form-error" role="alert">Please enter a valid email address.</span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="phone">
+                  Phone Number
+                  <span class="form-label__optional">(optional — for those who prefer a direct call)</span>
+                </label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  class="form-input"
+                  autocomplete="tel"
+                >
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="revenue">Approximate Annual Revenue</label>
+                <select id="revenue" name="revenue" class="form-select" required aria-required="true">
+                  <option value="" disabled selected>Select revenue range</option>
+                  <option value="under-250k">Under £250k</option>
+                  <option value="250k-500k">£250k – £500k</option>
+                  <option value="500k-1m">£500k – £1M</option>
+                  <option value="1m-2-5m">£1M – £2.5M</option>
+                  <option value="2-5m-5m">£2.5M – £5M</option>
+                  <option value="over-5m">Over £5M</option>
+                </select>
+                <span class="form-error" role="alert">Please select your approximate annual revenue.</span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="message">
+                  What prompted your enquiry?
+                  <span class="form-label__optional">(optional — any context helps us prepare)</span>
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-textarea"
+                  rows="4"
+                  placeholder="E.g. upcoming exit, tax efficiency concerns, rapid growth, restructuring…"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary form-submit">
+                Request Discovery Call
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg>
+              </button>
+
+            </form>
+
+            <!-- Success Message (shown after form submission) -->
+            <div class="form-success" role="status" aria-live="polite">
+              <h2 class="form-success__title">Enquiry received.</h2>
+              <p class="form-success__body">
+                Thank you — we have received your message and will be in touch within one business day.<br>
+                If your matter is time-sensitive, please call us directly on
+                <a href="tel:+442071234567" class="link-underline">+44 (0)20 7123 4567</a>.
+              </p>
+            </div>
+
+          </div>
+
+          <!-- RIGHT: CONTACT DETAILS + TRUST -->
+          <aside aria-label="Contact information and trust signals">
+
+            <h2 class="contact-details__title">Get in touch directly.</h2>
+
+            <div class="contact-detail-item">
+              <span class="contact-detail-item__label">Phone</span>
+              <a href="tel:+442071234567" class="contact-detail-item__value">+44 (0)20 7123 4567</a>
+              <span class="contact-detail-item__note">Monday – Friday, 9am – 6pm</span>
+            </div>
+
+            <div class="contact-detail-item">
+              <span class="contact-detail-item__label">Email</span>
+              <a href="mailto:enquiries@dcaccountancy.co.uk" class="contact-detail-item__value">
+                enquiries@dcaccountancy.co.uk
+              </a>
+            </div>
+
+            <div class="contact-detail-item">
+              <span class="contact-detail-item__label">Address</span>
+              <address class="contact-detail-item__value" style="font-style: normal; line-height: 1.65;">
+                DC Accountancy Services<br>
+                [Office Address]<br>
+                London
+              </address>
+            </div>
+
+            <!-- Trust Signals -->
+            <div class="contact-trust">
+              <h3 class="contact-trust__title">Before you submit</h3>
+              <ul class="contact-trust__items">
+                <li class="contact-trust__item">
+                  Your enquiry goes directly to Daniel Meguille.
+                </li>
+                <li class="contact-trust__item">
+                  The discovery call is entirely without obligation. We will tell you clearly whether DC Accountancy Services is the right fit.
+                </li>
+                <li class="contact-trust__item">
+                  All enquiries are treated in strict professional confidence.
+                </li>
+                <li class="contact-trust__item">
+                  We respond to every enquiry within one business day.
+                </li>
+                <li class="contact-trust__item">
+                  ICAEW Regulated Practice — Registration [000000].
+                </li>
+              </ul>
+            </div>
+
+            <!-- Map -->
+            <div class="map-embed" role="img" aria-label="Office location map">
+              <!--
+                PRODUCTION: Replace with a Google Maps iframe embed.
+                Apply greyscale styling via the Maps Styling API to match the site aesthetic:
+                https://developers.google.com/maps/documentation/javascript/styling
+
+                Example iframe:
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=..."
+                  width="100%"
+                  height="200"
+                  style="border:0; filter: grayscale(100%);"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  title="DC Accountancy Services office location"
+                ></iframe>
+              -->
+              Map — Replace with Google Maps embed
+            </div>
+
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="footer-brand">
+          <div class="footer-brand__logo">DC <span>Accountancy</span></div>
+          <p class="footer-brand__tagline">Strategic financial clarity and tax efficiency for owner-managed businesses in London.</p>
+          <div class="footer-brand__badge">ICAEW Regulated</div>
+        </div>
+        <nav aria-label="Footer navigation">
+          <h3 class="footer-nav__heading">Navigation</h3>
+          <ul class="footer-nav__links">
+            <li><a href="index.html" class="footer-nav__link">Home</a></li>
+            <li><a href="services.html" class="footer-nav__link">Services</a></li>
+            <li><a href="about.html" class="footer-nav__link">About Daniel</a></li>
+            <li><a href="contact.html" class="footer-nav__link">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="footer-contact">
+          <h3 class="footer-contact__heading">Contact</h3>
+          <div class="footer-contact__item">
+            <span class="footer-contact__label">Phone</span>
+            <span class="footer-contact__value"><a href="tel:+442071234567">+44 (0)20 7123 4567</a></span>
+          </div>
+          <div class="footer-contact__item">
+            <span class="footer-contact__label">Email</span>
+            <span class="footer-contact__value"><a href="mailto:enquiries@dcaccountancy.co.uk">enquiries@dcaccountancy.co.uk</a></span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <p class="footer-legal__copy">&copy; 2024 DC Accountancy Services Ltd. All rights reserved.</p>
+        <div class="footer-legal__links">
+          <a href="privacy-policy.html" class="footer-legal__link">Privacy Policy</a>
+          <a href="privacy-policy.html#cookies" class="footer-legal__link">Cookie Policy</a>
+        </div>
+        <p class="footer-legal__reg">DC Accountancy Services Ltd. Registered in England and Wales. Company No. [00000000]. ICAEW Registration No. [000000].</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/navigation.js" defer></script>
+  <script src="js/scroll-reveal.js" defer></script>
+  <script src="js/form-validation.js" defer></script>
+
+</body>
+</html>

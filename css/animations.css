@@ -1,0 +1,220 @@
+/* ============================================================
+   DC ACCOUNTANCY SERVICES — ANIMATIONS
+   Scroll reveal, transitions, keyframes
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   SCROLL REVEAL BASE STATE
+   Applied by JS via IntersectionObserver
+   ------------------------------------------------------------ */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger children — JS adds --reveal-delay CSS var per child */
+.reveal-stagger > * {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+}
+
+.reveal-stagger.is-visible > *:nth-child(1) { transition-delay: 0ms; }
+.reveal-stagger.is-visible > *:nth-child(2) { transition-delay: 100ms; }
+.reveal-stagger.is-visible > *:nth-child(3) { transition-delay: 200ms; }
+.reveal-stagger.is-visible > *:nth-child(4) { transition-delay: 300ms; }
+
+.reveal-stagger.is-visible > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ------------------------------------------------------------
+   FADE UP — for individual elements
+   ------------------------------------------------------------ */
+.fade-up {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 500ms var(--ease-out),
+    transform 500ms var(--ease-out);
+}
+
+.fade-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ------------------------------------------------------------
+   SCROLL INDICATOR (Hero)
+   ------------------------------------------------------------ */
+@keyframes scroll-down {
+  0%   { transform: scaleY(0); transform-origin: top; opacity: 1; }
+  50%  { transform: scaleY(1); transform-origin: top; opacity: 1; }
+  51%  { transform: scaleY(1); transform-origin: bottom; opacity: 1; }
+  100% { transform: scaleY(0); transform-origin: bottom; opacity: 0; }
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 2.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  opacity: 0.6;
+}
+
+.scroll-indicator__line {
+  width: 1px;
+  height: 48px;
+  background: var(--color-gold);
+  animation: scroll-down 2s var(--ease-out) infinite;
+}
+
+/* ------------------------------------------------------------
+   COUNTER ANIMATION TARGET
+   JS targets .counter-value
+   ------------------------------------------------------------ */
+.counter-value {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ------------------------------------------------------------
+   NAVIGATION — scroll-triggered background
+   ------------------------------------------------------------ */
+.site-nav {
+  transition:
+    background-color var(--duration-base) var(--ease-out),
+    backdrop-filter var(--duration-base) var(--ease-out),
+    border-color var(--duration-base) var(--ease-out),
+    box-shadow var(--duration-base) var(--ease-out);
+}
+
+.site-nav.scrolled {
+  background-color: rgba(245, 242, 236, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* ------------------------------------------------------------
+   CARD HOVER — service cards, testimonial cards
+   ------------------------------------------------------------ */
+.card {
+  border: 1px solid var(--color-border);
+  transition:
+    border-color var(--duration-base) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+  position: relative;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background-color: var(--color-border);
+  transition: background-color var(--duration-base) var(--ease-out);
+}
+
+.card:hover {
+  border-color: var(--color-gold);
+  transform: translateY(-2px);
+}
+
+.card:hover::before {
+  background-color: var(--color-gold);
+}
+
+/* Dark background card variant */
+.card--navy {
+  border-color: rgba(201, 168, 76, 0.25);
+}
+
+.card--navy::before {
+  background-color: rgba(201, 168, 76, 0.25);
+}
+
+.card--navy:hover {
+  border-color: var(--color-gold);
+}
+
+.card--navy:hover::before {
+  background-color: var(--color-gold);
+}
+
+/* ------------------------------------------------------------
+   PROCESS STEP NUMBER (large background numeral)
+   ------------------------------------------------------------ */
+.step-number {
+  font-family: var(--font-display);
+  font-size: 7.5rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--color-gold);
+  opacity: 0.12;
+  position: absolute;
+  top: -1.5rem;
+  left: -1rem;
+  pointer-events: none;
+  user-select: none;
+}
+
+/* ------------------------------------------------------------
+   MOBILE MENU ANIMATION
+   ------------------------------------------------------------ */
+@keyframes menu-open {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mobile-menu {
+  animation: menu-open 200ms var(--ease-out) both;
+}
+
+/* ------------------------------------------------------------
+   PREFERS REDUCED MOTION
+   ------------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal-stagger > *,
+  .fade-up,
+  .card,
+  .btn,
+  .link-cta {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .reveal,
+  .reveal-stagger > *,
+  .fade-up {
+    opacity: 1;
+    transform: none;
+  }
+
+  .scroll-indicator {
+    display: none;
+  }
+}
